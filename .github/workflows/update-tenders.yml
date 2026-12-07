@@ -21,10 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
       - name: Fetch open Limpopo tenders from eTenders
         run: node scripts/update-tenders.mjs || echo "eTenders unavailable, keeping the previous list"
       - name: Save if changed
@@ -32,13 +32,25 @@ jobs:
           git config user.name "FTBC tender update"
           git config user.email "noreply@ftbc.org.za"
           git add public/tenders.json
-          git diff --cached --quiet || (git commit -m "Daily tender update" && git push)
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: public
-      - id: deploy
-        uses: actions/deploy-pages@v4
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily tender update"
+            git pull --rebase origin main
+            git push
+          fi
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4
