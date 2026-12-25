@@ -1,36 +1,58 @@
 {
  "source": "National Treasury eTenders Portal (public OCDS data)",
  "sourceUrl": "https://www.etenders.gov.za",
- "fetchedAt": "2026-12-24T02:56:23.350Z",
- "publishedFrom": "2026-10-25",
- "scannedReleases": 1300,
- "failedPages": 46,
+ "fetchedAt": "2026-12-25T02:56:18.545Z",
+ "publishedFrom": "2026-10-26",
+ "scannedReleases": 1050,
+ "failedPages": 51,
  "counts": {
-  "local": 19,
-  "limpopo": 75
+  "local": 16,
+  "limpopo": 59
  },
  "tenders": [
   {
-   "id": "ocds-9t57fa-180132",
-   "ref": "EPMLM/8/3/557",
-   "title": "APPOINTMENT OF PANEL OF CIVIL ENGINEERING CONSULTANTS FOR THE MUNICIPALITY FOR A PERIOD OF 36 MONTHS",
-   "buyer": "Ephraim Mogale LM",
-   "category": "Construction",
+   "id": "ocds-9t57fa-180986",
+   "ref": "FTM/T07/26/27",
+   "title": "Re-advertisement: Appointment of Panel Experts to Provide Technical Financial Advisory, Internal Audit, Risk, Compliance and Forensic Investigation, Fixed Asset Management and…",
+   "buyer": "Fetakgomo Tubatse LM",
+   "category": "Professional services",
    "area": "local",
-   "published": "2026-11-26T00:00:00Z",
-   "closes": "2027-01-08T12:00:00Z",
+   "published": "2026-12-03T00:00:00Z",
+   "closes": "2026-12-28T12:00:00Z",
    "documents": [
     {
-     "title": "8-3-557 Civil engineering consultant Panel etender",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6c2c01bb-dcc8-434e-b45e-65ac5b2969fb.pdf&downloadedFileName=8-3-557%20Civil%20engineering%20consultant%20Panel%20etender.pdf"
+     "title": "FTM T07 26 27 - Panel for experts",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=141bcfd4-4879-479a-b72f-12bcb2dfbffe.pdf&downloadedFileName=FTM%20T07%2026%2027%20-%20Panel%20for%20experts.pdf"
     },
     {
-     "title": "Invitation to bid - Various Projects- 26 Nov 2026",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a553511a-7db2-4239-ba0a-c7435fbe2bf0.pdf&downloadedFileName=Invitation%20to%20bid%20-%20Various%20Projects-%20%2026%20Nov%202026.pdf"
+     "title": "Advert 03 December 2026",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4dfffc07-14a2-4f34-a02e-ed82e9516efc.pdf&downloadedFileName=Advert%2003%20December%202026.pdf"
     }
    ],
-   "tenderId": "180132",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=6c2c01bb-dcc8-434e-b45e-65ac5b2969fb.pdf&downloadedFileName=8-3-557%20Civil%20engineering%20consultant%20Panel%20etender.pdf"
+   "tenderId": "180986",
+   "url": "https://www.etenders.gov.za/home/Download?blobName=141bcfd4-4879-479a-b72f-12bcb2dfbffe.pdf&downloadedFileName=FTM%20T07%2026%2027%20-%20Panel%20for%20experts.pdf"
+  },
+  {
+   "id": "ocds-9t57fa-180991",
+   "ref": "FTM/T08/26/27",
+   "title": "Re-advertisement: Appointment of a Panel of Five (5) Service Providers for Probity Audit Services for a period of 36 months.",
+   "buyer": "Fetakgomo Tubatse LM",
+   "category": "Professional services",
+   "area": "local",
+   "published": "2026-12-03T00:00:00Z",
+   "closes": "2026-12-28T12:00:00Z",
+   "documents": [
+    {
+     "title": "FTM T08 26 27 - PANEL OF PROBITY AUDIT SERVICES",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7636d110-f861-44a1-9849-4dd26b02c004.pdf&downloadedFileName=FTM%20T08%2026%2027%20-%20PANEL%20OF%20PROBITY%20AUDIT%20SERVICES.pdf"
+    },
+    {
+     "title": "Advert 03 December 2026",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d99e458a-94ef-4fe7-81d4-6ad382a5c297.pdf&downloadedFileName=Advert%2003%20December%202026.pdf"
+    }
+   ],
+   "tenderId": "180991",
+   "url": "https://www.etenders.gov.za/home/Download?blobName=7636d110-f861-44a1-9849-4dd26b02c004.pdf&downloadedFileName=FTM%20T08%2026%2027%20-%20PANEL%20OF%20PROBITY%20AUDIT%20SERVICES.pdf"
   },
   {
    "id": "ocds-9t57fa-182160",
@@ -193,32 +215,6 @@
    "url": "https://www.etenders.gov.za/home/Download?blobName=0a1c5bcb-5d9a-44d3-b209-30b12a08624e.pdf&downloadedFileName=Advert%2003%20December%202026.pdf"
   },
   {
-   "id": "ocds-9t57fa-180133",
-   "ref": "EPMLM/8/3/559",
-   "title": "CONSTRUCTION OF MATLEREKENG SPORTS FACILITY (PHASE 2)",
-   "buyer": "Ephraim Mogale LM",
-   "category": "Construction",
-   "area": "local",
-   "published": "2026-11-26T00:00:00Z",
-   "closes": "2027-01-21T12:00:00Z",
-   "documents": [
-    {
-     "title": "8-3-559 Construction of Matlerekeng Sports Facility - Phase 2 etender",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=01c128d2-6034-4061-bd8f-3b8b277a2674.pdf&downloadedFileName=8-3-559%20Construction%20of%20Matlerekeng%20Sports%20Facility%20-%20Phase%202%20etender.pdf"
-    },
-    {
-     "title": "Invitation to bid - Various Projects- 26 Nov 2026",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6b25518b-f00f-4a29-bf75-88cb62c93f5a.pdf&downloadedFileName=Invitation%20to%20bid%20-%20Various%20Projects-%20%2026%20Nov%202026.pdf"
-    },
-    {
-     "title": "Matlerekeng Sports Complex Phase 2 Drawings",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ca9cc97b-5d81-4ae1-b783-a6ffacdcde58.pdf&downloadedFileName=Matlerekeng%20Sports%20Complex%20Phase%202%20Drawings.pdf"
-    }
-   ],
-   "tenderId": "180133",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=01c128d2-6034-4061-bd8f-3b8b277a2674.pdf&downloadedFileName=8-3-559%20Construction%20of%20Matlerekeng%20Sports%20Facility%20-%20Phase%202%20etender.pdf"
-  },
-  {
    "id": "ocds-9t57fa-182155",
    "ref": "EPMLM/8/3/549 Closing Extension",
    "title": "PROCUREMENT OF A SERVICE FOR THE QUARTERLY MAINTENANCE AND UPGRADE OF; HOSE REELS, FIRE XTINGUISHERS, FIRE DETECTORS IN REGISTRY AND FILE STORAGE CENTRES, FOR A PERIOD OF 36 MONTHS",
@@ -321,24 +317,6 @@
    "url": "https://www.etenders.gov.za/home/Download?blobName=28c66df5-00f8-4b16-8039-43521d09c0e1.pdf&downloadedFileName=Appointment%20of%20a%20Service%20Provider%20for%20Supply%2C%20Delivery%20and%20Installation%20of%20Fence%20at%20Masemola%20Youth%20Economic%20Empowerment%20Project%20situated%20at%20Vlakplaas%2C%20Ga%20Masemola.pdf"
   },
   {
-   "id": "ocds-9t57fa-180689",
-   "ref": "SK8/3/1-22/2026/2027",
-   "title": "Appointment of a Professional Service Provider for Rezoning of Erf 488, Groblersdal Ext 5- from Sport and Recreation Facility to Office Park (Once-Off).",
-   "buyer": "Sekhukhune DM",
-   "category": "Professional services",
-   "area": "local",
-   "published": "2026-12-01T00:00:00Z",
-   "closes": "2027-01-28T11:00:00Z",
-   "documents": [
-    {
-     "title": "Appointment of a Professional Service Provider for Rezoning of ERF 488…",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fee826b7-7b4b-4e3a-b0ec-9e60ebf03073.pdf&downloadedFileName=Appointment%20of%20a%20Professional%20Service%20Provider%20for%20Rezoning%20of%20ERF%20488%2C%20Groblersdal%20Ext%205%20From%20Sport%20and%20Recreation%20Facility%20to%20Office%20Park.pdf"
-    }
-   ],
-   "tenderId": "180689",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=fee826b7-7b4b-4e3a-b0ec-9e60ebf03073.pdf&downloadedFileName=Appointment%20of%20a%20Professional%20Service%20Provider%20for%20Rezoning%20of%20ERF%20488%2C%20Groblersdal%20Ext%205%20From%20Sport%20and%20Recreation%20Facility%20to%20Office%20Park.pdf"
-  },
-  {
    "id": "ocds-9t57fa-182124",
    "ref": "EPMLM/8/3/562",
    "title": "APPOINTMENT OF A SERVICE PROVIDER FOR PROVISION OF TRANSIT VIP AND SECURITY SERVICE PROTECTORS FOR A PERIOD OF 36 MONTHS",
@@ -369,222 +347,22 @@
    "url": "https://www.etenders.gov.za/home/Download?blobName=a79f563f-7f0b-4d43-8194-54f7fd4bc2f6.pdf&downloadedFileName=8-3-562%20VIP%20PROTECTION%20SERVICES%20OF%2036%20MONTHS%20ETENDER.pdf"
   },
   {
-   "id": "ocds-9t57fa-181928",
-   "ref": "LDPWRI-P/20695",
-   "title": "ACQUISITION/PROVISIONING OF OFFICE ACCOMMODATION FOR PROVINCIAL TREASURY IN JANE FURSE FOR A PERIOD OF 09 YEARS 11 MONTHS IN LIMPOPO PROVINCE.",
-   "buyer": "Limpopo Public Works",
-   "category": "Other",
-   "area": "local",
-   "published": "2026-12-10T00:00:00Z",
-   "closes": "2027-02-04T11:00:00Z",
-   "documents": [
-    {
-     "title": "LDPWRI-P 20695",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fa692122-1866-4c7b-8146-058f675ad150.pdf&downloadedFileName=LDPWRI-P%2020695.pdf"
-    }
-   ],
-   "tenderId": "181928",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=fa692122-1866-4c7b-8146-058f675ad150.pdf&downloadedFileName=LDPWRI-P%2020695.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-180674",
-   "ref": "SK8/3/1-23/2026/2027",
-   "title": "Appointment of a Professional Service Providers for Background Screening Services for a Period Three (3) Years.",
-   "buyer": "Sekhukhune DM",
-   "category": "Professional services",
-   "area": "local",
-   "published": "2026-12-01T00:00:00Z",
-   "closes": "2027-02-16T11:00:00Z",
-   "documents": [
-    {
-     "title": "Appointment of a Professional Service Providers for Background Screening…",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=45efcf51-fc9e-48b5-81af-a41385b9aca2.pdf&downloadedFileName=Appointment%20of%20a%20Professional%20Service%20Providers%20for%20Background%20Screening%20Services%20for%20a%20Period%20three%20years.pdf"
-    }
-   ],
-   "tenderId": "180674",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=45efcf51-fc9e-48b5-81af-a41385b9aca2.pdf&downloadedFileName=Appointment%20of%20a%20Professional%20Service%20Providers%20for%20Background%20Screening%20Services%20for%20a%20Period%20three%20years.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-181413",
-   "ref": "61 OF 2026",
-   "title": "Re-advertisement : Review of the local economic development strategy of the Makhado local municipality",
-   "buyer": "Makhado LM",
-   "category": "Other",
+   "id": "ocds-9t57fa-181345",
+   "ref": "RAL/2026/PANEL OF TRAINING SERVICE PROVIDERS",
+   "title": "Appointment of a panel of accredited training service providers for Roads Agency Limpopo (SOC) Ltd (RAL) for a period of thirty-six (36) months.",
+   "buyer": "Limpopo Limpopo Roads Agency",
+   "category": "Construction",
    "area": "limpopo",
-   "published": "2026-12-07T00:00:00Z",
-   "closes": "2026-12-28T12:00:00Z",
-   "documents": [
-    {
-     "title": "SOWETAN 3 DEC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7c627be5-9867-48c7-9e2a-3a220f96303e.pdf&downloadedFileName=SOWETAN%203%20DEC.pdf"
-    },
-    {
-     "title": "Bid no 61 of 2026 Review of the local economic development strategy of the…",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=348fd77d-dd8e-4c57-b458-cace09b394c6.pdf&downloadedFileName=Bid%20no%2061%20of%202026%20Review%20of%20the%20local%20economic%20development%20strategy%20of%20the%20Makhado%20local%20Municipality.pdf"
-    }
-   ],
-   "tenderId": "181413",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=7c627be5-9867-48c7-9e2a-3a220f96303e.pdf&downloadedFileName=SOWETAN%203%20DEC.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-181415",
-   "ref": "62 OF 2026",
-   "title": "Supply and delivery of office furniture for the whole municipality",
-   "buyer": "Makhado LM",
-   "category": "Supplies",
-   "area": "limpopo",
-   "published": "2026-12-07T00:00:00Z",
-   "closes": "2026-12-28T12:00:00Z",
-   "documents": [
-    {
-     "title": "Bid no 62 of 2026 Supply and delivery of office furniture",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b520dae8-c8bd-4430-8f02-131fd097a739.pdf&downloadedFileName=Bid%20no%2062%20of%202026%20Supply%20and%20delivery%20of%20%20office%20furniture.pdf"
-    },
-    {
-     "title": "SOWETAN 3 DEC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=492f26a4-3031-4942-9546-375db27701dd.pdf&downloadedFileName=SOWETAN%203%20DEC.pdf"
-    }
-   ],
-   "tenderId": "181415",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=b520dae8-c8bd-4430-8f02-131fd097a739.pdf&downloadedFileName=Bid%20no%2062%20of%202026%20Supply%20and%20delivery%20of%20%20office%20furniture.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-181416",
-   "ref": "63 OF 2026",
-   "title": "Development of Makhado local municipality human settlement sector plan",
-   "buyer": "Makhado LM",
-   "category": "Other",
-   "area": "limpopo",
-   "published": "2026-12-07T00:00:00Z",
-   "closes": "2026-12-28T12:00:00Z",
-   "documents": [
-    {
-     "title": "Bid no 63 of 2026 Development of Makhado local municipality human settlement…",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=604d18a6-40ae-422d-9c92-5d65642ed0bf.pdf&downloadedFileName=Bid%20no%2063%20of%202026%20Development%20of%20Makhado%20local%20municipality%20human%20settlement%20sector%20plan.pdf"
-    },
-    {
-     "title": "SOWETAN 3 DEC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0bb55168-61af-440b-8130-df5894a838e4.pdf&downloadedFileName=SOWETAN%203%20DEC.pdf"
-    }
-   ],
-   "tenderId": "181416",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=604d18a6-40ae-422d-9c92-5d65642ed0bf.pdf&downloadedFileName=Bid%20no%2063%20of%202026%20Development%20of%20Makhado%20local%20municipality%20human%20settlement%20sector%20plan.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-180351",
-   "ref": "PRDP 11 OF 2026-27",
-   "title": "TRAINING OF BENEFICIARIES FOR APPRENTICESHIP TRADE IN PLUMBER (FOR 100 BENEFICIARIES/LEARNERS) ON THE SERVICES SETA FUNDED DEVELOPMENTAL PROGRAMMES IN LIMPOPO PROVINCE FOR A…",
-   "buyer": "Limpopo Office of the Premier",
-   "category": "Training",
-   "area": "limpopo",
-   "published": "2026-11-27T00:00:00Z",
+   "published": "2026-12-04T00:00:00Z",
    "closes": "2027-01-15T11:00:00Z",
    "documents": [
     {
-     "title": "BID DOCUMENT PRDP 11 OF 2026-27 PLUMBER",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=75c880be-f919-44f7-bb8a-e4a1cf136b8b.pdf&downloadedFileName=BID%20DOCUMENT%20PRDP%2011%20OF%202026-27%20PLUMBER.pdf"
+     "title": "Panel of Training Service Providers",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=81083e4d-61c7-4f3f-9434-c519195c1790.pdf&downloadedFileName=Panel%20of%20Training%20Service%20Providers.pdf"
     }
    ],
-   "tenderId": "180351",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=75c880be-f919-44f7-bb8a-e4a1cf136b8b.pdf&downloadedFileName=BID%20DOCUMENT%20PRDP%2011%20OF%202026-27%20PLUMBER.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-180353",
-   "ref": "PRDP 12 OF 2026-27",
-   "title": "TRAINING OF BENEFICIARIES FOR APPRENTICESHIP TRADE IN WELDER FOR 100 BENEFICIARIES/LEARNERS) ON THE SERVICES SETA FUNDED DEVELOPMENTAL PROGRAMMES IN LIMPOPO PROVINCE FOR A PERIOD…",
-   "buyer": "Limpopo Office of the Premier",
-   "category": "Training",
-   "area": "limpopo",
-   "published": "2026-11-27T00:00:00Z",
-   "closes": "2027-01-15T11:00:00Z",
-   "documents": [
-    {
-     "title": "PRDP 12",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7cb148b0-19b5-43b3-abe9-c0bdd968c4bd.pdf&downloadedFileName=PRDP%2012.pdf"
-    }
-   ],
-   "tenderId": "180353",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=7cb148b0-19b5-43b3-abe9-c0bdd968c4bd.pdf&downloadedFileName=PRDP%2012.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-180355",
-   "ref": "PRDP 07 OF 2026-27",
-   "title": "TRAINING OF BENEFICIARIES FOR APPRENTICESHIP TRADE IN DIESEL MECHANIC (FOR 100 BENEFICIARIES/LEARNERS) ON THE SERVICES SETA FUNDED DEVELOPMENTAL PROGRAMMES IN LIMPOPO PROVINCE…",
-   "buyer": "Limpopo Office of the Premier",
-   "category": "Training",
-   "area": "limpopo",
-   "published": "2026-11-27T00:00:00Z",
-   "closes": "2027-01-15T11:00:00Z",
-   "documents": [
-    {
-     "title": "PRDP 07",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=aa082b2d-8258-4d52-b72a-84c76bc457a1.pdf&downloadedFileName=PRDP%2007.pdf"
-    }
-   ],
-   "tenderId": "180355",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=aa082b2d-8258-4d52-b72a-84c76bc457a1.pdf&downloadedFileName=PRDP%2007.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-179810",
-   "ref": "W11587",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER TO RENDER TRAVEL RESERVATION SERVICES FOR THE DEPARTMENT OF WATER AND SANITATION: LIMPOPO PROVINCIAL OFFICE MAIN ACCOUNT FOR A PERIOD OF 24 MONTHS",
-   "buyer": "Water and Sanitation",
-   "category": "Professional services",
-   "area": "limpopo",
-   "published": "2026-11-25T00:00:00Z",
-   "closes": "2027-01-15T11:00:00Z",
-   "documents": [
-    {
-     "title": "W11587- Travel Management Services Limpopo Province Tender Document",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9111d28d-15f6-4d4f-9837-346371312a47.pdf&downloadedFileName=W11587-%20Travel%20Management%20Services%20Limpopo%20Province%20Tender%20Document.pdf"
-    }
-   ],
-   "tenderId": "179810",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=9111d28d-15f6-4d4f-9837-346371312a47.pdf&downloadedFileName=W11587-%20Travel%20Management%20Services%20Limpopo%20Province%20Tender%20Document.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-181419",
-   "ref": "64 OF 2026",
-   "title": "Re-advertisement: printing and posting of consumer statement for a period of three (03) years",
-   "buyer": "Makhado LM",
-   "category": "Other",
-   "area": "limpopo",
-   "published": "2026-12-07T00:00:00Z",
-   "closes": "2027-01-15T12:00:00Z",
-   "documents": [
-    {
-     "title": "Bid no 64 of 2026 Re-advertisement Printing and posting pf consumer statements…",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fa866b9f-78a9-4980-b602-2b3e201e167d.pdf&downloadedFileName=Bid%20no%2064%20of%202026%20Re-advertisement%20Printing%20and%20posting%20pf%20consumer%20%20statements%20for%20the%20period%20of%20three%20years.pdf"
-    },
-    {
-     "title": "SOWETAN 3 DEC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b64e9e10-075e-4e08-9461-de5fe62b031b.pdf&downloadedFileName=SOWETAN%203%20DEC.pdf"
-    }
-   ],
-   "tenderId": "181419",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=fa866b9f-78a9-4980-b602-2b3e201e167d.pdf&downloadedFileName=Bid%20no%2064%20of%202026%20Re-advertisement%20Printing%20and%20posting%20pf%20consumer%20%20statements%20for%20the%20period%20of%20three%20years.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-181421",
-   "ref": "65 OF 2026",
-   "title": "Provision of air travel and accommodation for the period of three (03) years",
-   "buyer": "Makhado LM",
-   "category": "Professional services",
-   "area": "limpopo",
-   "published": "2026-12-07T00:00:00Z",
-   "closes": "2027-01-15T12:00:00Z",
-   "documents": [
-    {
-     "title": "SOWETAN 3 DEC",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=13199cca-7195-4143-96b0-01f9f11de67c.pdf&downloadedFileName=SOWETAN%203%20DEC.pdf"
-    },
-    {
-     "title": "Bid no 65 of 2026 Provision Air Travel and accomodations for the period of…",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=721e731c-54fc-4a66-a6c0-5d7fb81755ec.pdf&downloadedFileName=Bid%20no%2065%20of%202026%20Provision%20Air%20Travel%20and%20accomodations%20for%20the%20period%20of%20three%20years.pdf"
-    }
-   ],
-   "tenderId": "181421",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=13199cca-7195-4143-96b0-01f9f11de67c.pdf&downloadedFileName=SOWETAN%203%20DEC.pdf"
+   "tenderId": "181345",
+   "url": "https://www.etenders.gov.za/home/Download?blobName=81083e4d-61c7-4f3f-9434-c519195c1790.pdf&downloadedFileName=Panel%20of%20Training%20Service%20Providers.pdf"
   },
   {
    "id": "ocds-9t57fa-182507",
@@ -875,28 +653,6 @@
    "url": "https://www.etenders.gov.za/home/Download?blobName=6abb3fbd-965f-49a9-b7d3-0f2cebbb723f.pdf&downloadedFileName=ToR%20for%20Humanitarian%20Aid_%20LIMPOPO%20final%2006-26-GA-LP.pdf"
   },
   {
-   "id": "ocds-9t57fa-180001",
-   "ref": "SANBI G596/2026",
-   "title": "THE APPOINTMENT OF AN OPERATOR TO OPERATE THE RESTAURANT AND GUEST HOUSES AT THE THOHOYANDOU NATIONAL BOTANICAL GARDEN (TNBG), LIMPOPO FOR A PERIOD OF FIVE YEARS",
-   "buyer": "South African National Biodiversity Institute",
-   "category": "Other",
-   "area": "limpopo",
-   "published": "2026-11-26T00:00:00Z",
-   "closes": "2027-01-22T11:00:00Z",
-   "documents": [
-    {
-     "title": "TNBG Restaurant and Guest TOR",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3147a241-b545-4948-b58c-277a07dc28b2.pdf&downloadedFileName=TNBG%20Restaurant%20and%20Guest%20TOR.pdf"
-    },
-    {
-     "title": "Special Conditions of a Contract",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=24ab539c-40fe-4cf5-a1b0-f46c9d8d7083.pdf&downloadedFileName=Special%20Conditions%20of%20a%20Contract.pdf"
-    }
-   ],
-   "tenderId": "180001",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=3147a241-b545-4948-b58c-277a07dc28b2.pdf&downloadedFileName=TNBG%20Restaurant%20and%20Guest%20TOR.pdf"
-  },
-  {
    "id": "ocds-9t57fa-181273",
    "ref": "SCMU 42/2026",
    "title": "PANEL FOR TRAVEL MANAGEMENT SERVICES FOR GTM FOR THE PERIOD OF 36 MONTHS",
@@ -949,32 +705,6 @@
    ],
    "tenderId": "182322",
    "url": "https://www.etenders.gov.za/home/Download?blobName=fe6ef291-e4c6-4306-81dc-c546ec720845.pdf&downloadedFileName=window_261215_120307.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-181115",
-   "ref": "INF-W16/2026/2027",
-   "title": "SEFENE EISLEBEN MATSEKE AND RAMATSHOWE REGIONAL WATER SUPPLY PHASE 2 – CONTRACT D (SEFENE)",
-   "buyer": "Capricorn DM",
-   "category": "Supplies",
-   "area": "limpopo",
-   "published": "2026-12-03T00:00:00Z",
-   "closes": "2027-01-25T11:00:00Z",
-   "documents": [
-    {
-     "title": "BID NOTICE SEFENE EISLEBEN MATSEKE AND RAMATSHOWE REGIONAL WATER SUPPLY PHASE…",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=77422405-3699-4d03-a23d-46c68f927d9f.pdf&downloadedFileName=BID%20NOTICE%20SEFENE%20EISLEBEN%20MATSEKE%20AND%20RAMATSHOWE%20REGIONAL%20WATER%20SUPPLY%20PHASE%202.%20CONTRACT%20D%20SEFENE.pdf"
-    },
-    {
-     "title": "Sefene Water Supply - Contract D - unPriced BOQ Rev 0.xls",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c7c140a4-af0a-47d2-8eff-a316a3a905c6.xls&downloadedFileName=Sefene%20Water%20Supply%20-%20Contract%20D%20-%20unPriced%20BOQ%20Rev%200.xls"
-    },
-    {
-     "title": "TENDER DOCUMENT SEFENE EISLEBEN MATSEKE AND RAMATSHOWE REGIONAL WATER SUPPLY…",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6e95927b-cdf4-45c6-a5a6-d150c46b24a0.pdf&downloadedFileName=TENDER%20DOCUMENT%20SEFENE%20EISLEBEN%20MATSEKE%20AND%20RAMATSHOWE%20REGIONAL%20WATER%20SUPPLY%20PHASE%202%20%E2%80%93%20CONTRACT%20D%20%28SEFENE%29.pdf"
-    }
-   ],
-   "tenderId": "181115",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=77422405-3699-4d03-a23d-46c68f927d9f.pdf&downloadedFileName=BID%20NOTICE%20SEFENE%20EISLEBEN%20MATSEKE%20AND%20RAMATSHOWE%20REGIONAL%20WATER%20SUPPLY%20PHASE%202.%20CONTRACT%20D%20SEFENE.pdf"
   },
   {
    "id": "ocds-9t57fa-182313",
@@ -1037,24 +767,6 @@
    ],
    "tenderId": "180765",
    "url": "https://www.etenders.gov.za/home/Download?blobName=b5128af2-5db8-4b47-972b-1ade5f9f5a28.zip&downloadedFileName=RFP068.2026%20Tender%20Pack.zip"
-  },
-  {
-   "id": "ocds-9t57fa-181502",
-   "ref": "EDET 332/2026",
-   "title": "APPOINTMENT OF MAXIMUM OF FIVE PANEL OF SERVICE PROVIDERS TO DESIGN, MANUFACTURE, AND INSTALLATION OF TOURISM SIGNAGES FOR A PERIOD OF THREE (3) YEARS",
-   "buyer": "Limpopo Economic Development Environment & Tourism",
-   "category": "Other",
-   "area": "limpopo",
-   "published": "2026-12-07T00:00:00Z",
-   "closes": "2027-01-28T11:00:00Z",
-   "documents": [
-    {
-     "title": "BID DOCUMENT EDET 332-2026",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d54520c0-7785-4415-bf93-3625d632db83.pdf&downloadedFileName=BID%20DOCUMENT%20EDET%20332-2026.pdf"
-    }
-   ],
-   "tenderId": "181502",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=d54520c0-7785-4415-bf93-3625d632db83.pdf&downloadedFileName=BID%20DOCUMENT%20EDET%20332-2026.pdf"
   },
   {
    "id": "ocds-9t57fa-182258",
@@ -1217,42 +929,6 @@
    ],
    "tenderId": "181926",
    "url": "https://www.etenders.gov.za/home/Download?blobName=b4051378-9a52-4993-8072-fdabb0fa2659.pdf&downloadedFileName=LDPWRI-R%2020693%20%282%29.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-181931",
-   "ref": "LDPWRI-P/20698",
-   "title": "ACQUISITION/PROVISIONING OF OFFICE ACCOMMODATION FOR THE DEPARTMENT OF TRANSPORT AND COMMUNITY SAFETY-MUSINA TRAFFIC STATION FOR A PERIOD OF 09 YEARS 11 MONTHS IN LIMPOPO",
-   "buyer": "Limpopo Public Works",
-   "category": "Other",
-   "area": "limpopo",
-   "published": "2026-12-10T00:00:00Z",
-   "closes": "2027-02-04T11:00:00Z",
-   "documents": [
-    {
-     "title": "LDPWI-P 20698",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=394ab65d-d590-4a03-b644-96475cae4bf3.pdf&downloadedFileName=LDPWI-P%2020698.pdf"
-    }
-   ],
-   "tenderId": "181931",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=394ab65d-d590-4a03-b644-96475cae4bf3.pdf&downloadedFileName=LDPWI-P%2020698.pdf"
-  },
-  {
-   "id": "ocds-9t57fa-181935",
-   "ref": "LDPWRI-P/20699",
-   "title": "ACQUISITION/PROVISIONING OF OFFICE ACCOMMODATION OF DEPARTMENT OF TRANSPORT AND COMMUNITY SAFETY-MALAMULELE TRAFFIC STATION FOR A PERIOD OF 09 YEARS 11 MONTHS IN LIMPOPO PROVINCE.",
-   "buyer": "Limpopo Public Works",
-   "category": "Other",
-   "area": "limpopo",
-   "published": "2026-12-10T00:00:00Z",
-   "closes": "2027-02-04T11:00:00Z",
-   "documents": [
-    {
-     "title": "LDPWRI-P 20699",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6d5c5fed-bd27-4d47-8de4-6d6acea57f46.pdf&downloadedFileName=LDPWRI-P%2020699.pdf"
-    }
-   ],
-   "tenderId": "181935",
-   "url": "https://www.etenders.gov.za/home/Download?blobName=6d5c5fed-bd27-4d47-8de4-6d6acea57f46.pdf&downloadedFileName=LDPWRI-P%2020699.pdf"
   },
   {
    "id": "ocds-9t57fa-182617",
